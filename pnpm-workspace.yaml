@@ -26,12 +26,10 @@ overrides:
 peerDependencyRules:
   allowAny:
     - vite
-    - vitest
   allowedVersions:
     vite: '*'
-    vitest: '*'
 catalog:
-  vite: npm:@voidzero-dev/vite-plus-core@8.4.2000
+  vite: npm:@voidzero-dev/vite-plus-core@0.0.0-commit.4593ae4099ec3a3aa0f39a8dfe61b0aac0322f91
   vitest: 5.1.2
-  vite-plus: 1.10.0
+  vite-plus: 0.0.0-commit.4593ae4099ec3a3aa0f39a8dfe61b0aac0322f91
   '@vitest/coverage-v8': 5.1.2
